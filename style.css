@@ -1,0 +1,175 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header,footer{
+    background-color: black;
+    color: beige;
+    
+}
+footer{
+     position: absolute;
+    bottom: 0%;
+    text-align: center;
+    font-family: 22px;
+    
+}
+header h1{
+    font-size: 22px;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px 0;
+
+
+}
+nav ul li{
+    list-style: none;
+    display: inline-block;
+}
+nav ul li a{
+    text-decoration: none;
+    color: beige;
+    font-size: 18px;
+    padding:  0 18px;
+}
+h1{
+    font-size:xx-large 30px;
+    display: flex;
+    align-items: center;
+}
+h4{
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-style: italic;
+    color: grey
+}
+img{
+    width: 400px;
+    max-width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+    border-radius: 10%;
+
+}
+.wrapper{
+    padding: 0 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 4rem;
+}
+h3{
+    align-items: baseline;
+    font-size: xx-large;
+    color: black;
+}
+.intro{
+    flex: 1;
+}
+#myimage{
+    height: 400px;
+    width: 1200;
+}
+.img-row{
+    display: flex;
+
+    gap: 10px;
+
+}
+.img-row{
+    width: 200px;
+    height: auto;
+
+}
+img{
+    width: 400px;
+    max-width: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+    border-radius: 10%;}
+
+
+.wrap{
+    padding: 0 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 4rem;}
+
+    .int{
+    flex: 1;}
+    
+h4{
+    align-items: center;
+    width: 1200px;
+    
+}
+.recipe{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 30px;
+}
+.recipe-image img{
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+}
+.recipe-text{
+    width: 490px;
+}
+.recipe-text h2{
+    font-size: 900px;
+}
+.recipe-text p{
+    font-size: 20px;
+}
+.recipe-text a{
+    text-decoration: none;
+    background: orange;
+    color: aliceblue;
+    padding: 4px 10px;
+    border-radius: px;
+}
+.intro a{
+    color: aliceblue;
+    text-decoration: none;
+    background: orange;
+    padding: 4px 10px;
+    border-radius: px;
+}
+.reci{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 30px;
+}
+.recipe-ima img{
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+}
+.recipe-te{
+    width: 490px;
+}
+.recipe-te h2{
+    font-size: 30px;
+}
+.recipe-te p{
+    font-size: 20px;
+}
+.recipe-te a{
+    text-decoration: none;
+    background: orange;
+    color: aliceblue;
+    padding: 4px 10px;
+    border-radius: px;
+}
